@@ -50,3 +50,6 @@ kaggle.json
 *.csv
 results/detailed_results.csv
 results/logs/
+
+# Claude Code
+.claude/
