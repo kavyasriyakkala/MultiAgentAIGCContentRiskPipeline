@@ -179,7 +179,7 @@ Punctuation density, unique word ratio, and repetition are strong signals — co
 - **Judge not fully evaluated:** Free tier quota (20 req/day) prevents running the judge on the full test set. A paid tier or batched evaluation across days is needed for complete cascade metrics.
 - **Shared embeddings:** Tool 1 and Tool 2 both use the same TF-IDF representation, so they are not fully independent. A future version could use a separate embedding model for Tool 1.
 - **Dataset age:** Training data is GPT-2 era; performance on GPT-4/Claude-generated reviews is unknown and likely lower.
-- **No cross-validation:** Results are from a single 80/20 split; confidence intervals not computed.
+
 
 ## References
 
