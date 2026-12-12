@@ -181,18 +181,6 @@ Punctuation density, unique word ratio, and repetition are strong signals — co
 - **Dataset age:** Training data is GPT-2 era; performance on GPT-4/Claude-generated reviews is unknown and likely lower.
 - **No cross-validation:** Results are from a single 80/20 split; confidence intervals not computed.
 
-## For Employers / Portfolio
-
-**Highlight:**
-> Built a multi-agent fake review detector achieving **85.7% accuracy / 94.5% AUROC** on 1,000 real e-commerce reviews — **+7.8pp over a logistic regression baseline**. Designed a cost-aware cascade that routes only uncertain cases (45.8%) to an LLM judge, with the judge deliberately blinded to prevent anchoring. Demonstrates: multi-agent orchestration, ML pipeline design, cost-aware API routing, graceful degradation, and JSON observability tracing.
-
-**Key Skills Demonstrated:**
-- Multi-agent ReAct-style orchestration
-- ML pipeline design (feature engineering, XGBoost training, baseline comparison)
-- Cost-aware API routing with graceful degradation
-- LLM integration (blind judge pattern, retry logic, SDK migration)
-- JSON-based observability and tracing
-
 ## References
 
 - **Dataset:** [Salminen et al. (2020) - Fake Reviews Dataset](https://osf.io/mryx5/)
